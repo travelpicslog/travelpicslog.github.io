@@ -34,7 +34,7 @@ section { padding: 72px 0; }
 .lang summary::after { content: ""; border: 5px solid transparent; border-top-color: var(--ink); margin-top: 5px; }
 .lang[open] summary::after { border-top-color: transparent; border-bottom-color: var(--ink); margin: 0 0 5px; }
 .flag { width: 22px; height: 16.5px; border-radius: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,.12); object-fit: cover; }
-.lang ul { position: absolute; left: 0; top: calc(100% + 6px); margin: 0; padding: 6px; list-style: none; background: var(--card);
+.lang ul { position: absolute; right: 0; top: calc(100% + 6px); margin: 0; padding: 6px; list-style: none; background: var(--card);
   border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 12px 30px rgba(31,42,68,.18); width: 230px; max-height: 70vh; overflow: auto; }
 .lang li a { display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 8px; color: var(--ink); text-decoration: none; font-size: 15px; }
 .lang li a:hover, .lang li a[aria-current] { background: #EDE3CF; }
