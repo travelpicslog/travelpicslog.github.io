@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+/* First visit to the English page: open the language of the browser/system, if the site has it.
+   Nothing is stored; coming from another page of this site (e.g. the language menu) never redirects. */
+(function () {
+  if (document.referrer && document.referrer.indexOf(location.host) !== -1) return;
+  var have = ["it", "es", "fr", "de", "pt", "nl", "pl", "cs", "ro", "sv", "uk", "ru", "tr", "ja", "ko"], langs = navigator.languages || [navigator.language || ""];
+  for (var i = 0; i < langs.length; i++) {
+    var c = (langs[i] || "").toLowerCase().slice(0, 2);
+    if (c === "en") return;
+    if (have.indexOf(c) !== -1) { location.replace("/" + c + "/" + location.hash); return; }
+  }
+})();
+</script>
+<title>TravelPicsLog: animated travel map video from your photos</title>
+<meta name="description" content="Turn your trip photos and videos into an animated 3D travel map video, with GPX route animation, 3D vehicles and export up to 4K. Free for Android.">
+<link rel="canonical" href="https://travelpicslog.github.io/">
+<link rel="alternate" hreflang="en-GB" href="https://travelpicslog.github.io/">
+<link rel="alternate" hreflang="it" href="https://travelpicslog.github.io/it/">
+<link rel="alternate" hreflang="es" href="https://travelpicslog.github.io/es/">
+<link rel="alternate" hreflang="fr" href="https://travelpicslog.github.io/fr/">
+<link rel="alternate" hreflang="de" href="https://travelpicslog.github.io/de/">
+<link rel="alternate" hreflang="pt" href="https://travelpicslog.github.io/pt/">
+<link rel="alternate" hreflang="nl" href="https://travelpicslog.github.io/nl/">
+<link rel="alternate" hreflang="pl" href="https://travelpicslog.github.io/pl/">
+<link rel="alternate" hreflang="cs" href="https://travelpicslog.github.io/cs/">
+<link rel="alternate" hreflang="ro" href="https://travelpicslog.github.io/ro/">
+<link rel="alternate" hreflang="sv" href="https://travelpicslog.github.io/sv/">
+<link rel="alternate" hreflang="uk" href="https://travelpicslog.github.io/uk/">
+<link rel="alternate" hreflang="ru" href="https://travelpicslog.github.io/ru/">
+<link rel="alternate" hreflang="tr" href="https://travelpicslog.github.io/tr/">
+<link rel="alternate" hreflang="ja" href="https://travelpicslog.github.io/ja/">
+<link rel="alternate" hreflang="ko" href="https://travelpicslog.github.io/ko/">
+<link rel="alternate" hreflang="x-default" href="https://travelpicslog.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TravelPicsLog">
+<meta property="og:title" content="TravelPicsLog: animated travel map video from your photos">
+<meta property="og:description" content="Turn your trip photos and videos into an animated 3D travel map video, with GPX route animation, 3D vehicles and export up to 4K. Free for Android.">
+<meta property="og:url" content="https://travelpicslog.github.io/">
+<meta property="og:image" content="https://travelpicslog.github.io/img/og-en.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F6EFE0">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<link rel="preload" as="image" href="/img/hero.webp" imagesrcset="/img/hero-1200.webp 1200w, /img/hero.webp 2212w" imagesizes="100vw">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "TravelPicsLog", "operatingSystem": "Android", "applicationCategory": "TravelApplication", "description": "Turn your trip photos and videos into an animated 3D travel map video, with GPX route animation, 3D vehicles and export up to 4K. Free for Android.", "url": "https://travelpicslog.github.io/", "image": "https://travelpicslog.github.io/img/icon-512.png", "screenshot": ["https://travelpicslog.github.io/img/shots/en/01.webp", "https://travelpicslog.github.io/img/shots/en/02.webp", "https://travelpicslog.github.io/img/shots/en/03.webp", "https://travelpicslog.github.io/img/shots/en/04.webp", "https://travelpicslog.github.io/img/shots/en/05.webp", "https://travelpicslog.github.io/img/shots/en/06.webp", "https://travelpicslog.github.io/img/shots/en/07.webp", "https://travelpicslog.github.io/img/shots/en/08.webp"], "installUrl": "https://play.google.com/store/apps/details?id=com.teo.travelpicslog", "inLanguage": "en-GB", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I have to draw the route on the map?", "acceptedAnswer": {"@type": "Answer", "text": "No. TravelPicsLog reads the place and time saved in your photos and videos by the camera and puts every stop on the map in the right order. You can still move, add or remove stops by hand."}}, {"@type": "Question", "name": "What if a photo has no location?", "acceptedAnswer": {"@type": "Answer", "text": "One tap on the map and it's in place. Photos with location are placed automatically."}}, {"@type": "Question", "name": "Can I make a video from a GPX track?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Open a GPX, KML or KMZ file and the route is animated along the real path, at its real pace if you like, with the elevation profile and the photos you took along the way."}}, {"@type": "Question", "name": "Can I use photos from Google Drive?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can pick photos and videos from your gallery or from Google Drive."}}, {"@type": "Question", "name": "Which video formats can I export?", "acceptedAnswer": {"@type": "Answer", "text": "Vertical 9:16 for reels, stories and shorts, square 1:1 and wide 16:9, up to 4K and up to 60 frames per second. The video is saved in your gallery as an MP4 file."}}, {"@type": "Question", "name": "Can I use my phone while the video is exporting?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The export carries on even with the screen off or another app open."}}, {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "The app is free to download and your first export is free, with a watermark and up to Full HD. A one-time purchase unlocks every video without the watermark, up to 4K. There is no subscription."}}, {"@type": "Question", "name": "Are my photos uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The video is made on your phone and your photos and videos are never uploaded."}}, {"@type": "Question", "name": "Can I post the videos on social media?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, also on monetised channels, as long as the map credits in the video stay visible."}}, {"@type": "Question", "name": "Does it work on tablets?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, on Android phones and tablets, in light or dark style."}}, {"@type": "Question", "name": "Which languages does the app speak?", "acceptedAnswer": {"@type": "Answer", "text": "English, Italian, Spanish, French, German, Portuguese, Japanese, Korean, Russian, Polish, Dutch, Turkish, Ukrainian, Swedish, Czech and Romanian."}}, {"@type": "Question", "name": "Is there an iPhone version?", "acceptedAnswer": {"@type": "Answer", "text": "Today TravelPicsLog is available for Android on Google Play."}}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<details class="lang"><summary aria-label="Language"><img class="flag" src="/img/flags/gb.svg" width="22" height="16" alt="">EN</summary><ul><li><a href="/" hreflang="en-GB" lang="en-GB" aria-current="page"><img class="flag" src="/img/flags/gb.svg" width="22" height="16" alt=""><b>EN</b>English</a></li><li><a href="/it/" hreflang="it" lang="it"><img class="flag" src="/img/flags/it.svg" width="22" height="16" alt=""><b>IT</b>Italiano</a></li><li><a href="/es/" hreflang="es" lang="es"><img class="flag" src="/img/flags/es.svg" width="22" height="16" alt=""><b>ES</b>Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr"><img class="flag" src="/img/flags/fr.svg" width="22" height="16" alt=""><b>FR</b>Français</a></li><li><a href="/de/" hreflang="de" lang="de"><img class="flag" src="/img/flags/de.svg" width="22" height="16" alt=""><b>DE</b>Deutsch</a></li><li><a href="/pt/" hreflang="pt" lang="pt"><img class="flag" src="/img/flags/br.svg" width="22" height="16" alt=""><b>PT</b>Português</a></li><li><a href="/nl/" hreflang="nl" lang="nl"><img class="flag" src="/img/flags/nl.svg" width="22" height="16" alt=""><b>NL</b>Nederlands</a></li><li><a href="/pl/" hreflang="pl" lang="pl"><img class="flag" src="/img/flags/pl.svg" width="22" height="16" alt=""><b>PL</b>Polski</a></li><li><a href="/cs/" hreflang="cs" lang="cs"><img class="flag" src="/img/flags/cz.svg" width="22" height="16" alt=""><b>CS</b>Čeština</a></li><li><a href="/ro/" hreflang="ro" lang="ro"><img class="flag" src="/img/flags/ro.svg" width="22" height="16" alt=""><b>RO</b>Română</a></li><li><a href="/sv/" hreflang="sv" lang="sv"><img class="flag" src="/img/flags/se.svg" width="22" height="16" alt=""><b>SV</b>Svenska</a></li><li><a href="/uk/" hreflang="uk" lang="uk"><img class="flag" src="/img/flags/ua.svg" width="22" height="16" alt=""><b>UK</b>Українська</a></li><li><a href="/ru/" hreflang="ru" lang="ru"><img class="flag" src="/img/flags/ru.svg" width="22" height="16" alt=""><b>RU</b>Русский</a></li><li><a href="/tr/" hreflang="tr" lang="tr"><img class="flag" src="/img/flags/tr.svg" width="22" height="16" alt=""><b>TR</b>Türkçe</a></li><li><a href="/ja/" hreflang="ja" lang="ja"><img class="flag" src="/img/flags/jp.svg" width="22" height="16" alt=""><b>JA</b>日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko"><img class="flag" src="/img/flags/kr.svg" width="22" height="16" alt=""><b>KO</b>한국어</a></li></ul></details>
+<a class="brand" href="/"><img src="/img/icon-192.png" width="34" height="34" alt="TravelPicsLog"><span>TravelPicsLog</span></a>
+<a class="get" href="https://play.google.com/store/apps/details?id=com.teo.travelpicslog&amp;hl=en_GB&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Den">Download</a>
+</div></header>
+
+<main>
+<section class="hero">
+<img src="/img/hero.webp" srcset="/img/hero-1200.webp 1200w, /img/hero.webp 2212w" sizes="100vw" width="2212" height="1080" alt="" fetchpriority="high">
+<div class="hero-text">
+<img class="wordmark" src="/img/wordmark.webp" width="900" height="228" alt="TravelPicsLog">
+<h1>Your photos and videos build the trip</h1>
+<a class="cta" href="https://play.google.com/store/apps/details?id=com.teo.travelpicslog&amp;hl=en_GB&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Den"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>Get it on Google Play</a>
+<span class="cta-note">Free to download · Android phones and tablets</span>
+</div>
+</section>
+
+<section class="intro"><div class="wrap">
+<div>
+<p class="lead">TravelPicsLog turns your holiday photos and videos into an animated travel map video: a little car, train, plane or boat travels across a 3D map from stop to stop, and every picture pops up right where you took it.</p>
+<ul class="pills"><li>Free to try</li><li>No ads</li><li>Photos stay on your phone</li><li>Up to 4K</li><li>GPX · KML · KMZ</li><li>Reels, stories and shorts</li></ul>
+</div>
+<div class="phone"><video src="/img/demo.mp4" poster="/img/demo-poster.jpg" width="540" height="960" autoplay muted loop playsinline preload="metadata" aria-label="Animated travel map video made with TravelPicsLog"></video></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2>Three steps, nothing to draw</h2>
+<p class="sub">No route to trace and no editing skills needed: the app does the work.</p>
+<div class="steps"><div class="step"><h3>Pick your photos and videos</h3><p>Choose them from your gallery or from Google Drive. The app reads where and when each one was taken.</p></div><div class="step"><h3>Your route builds itself</h3><p>Stops land on the map in the right order. Pick a vehicle for each leg, a map style and a story template.</p></div><div class="step"><h3>Export and share</h3><p>Watch the full preview, then save the video in vertical, square or wide format, ready for social media or the family chat.</p></div></div>
+</div></section>
+
+<section class="rows"><div class="wrap">
+<h2 class="center">Everything you need for a travel video</h2>
+<div class="row"><div class="shot"><img src="/img/shots/en/04.webp" width="540" height="960" loading="lazy" alt="Your trip on the map, without drawing"></div><div><span class="kicker">Automatic</span><h3>Your trip on the map, without drawing</h3><p>TravelPicsLog reads the place and time saved by the camera in every photo and video, then builds the stops and the route by itself.</p><ul><li>Stops sorted by date and grouped by distance</li><li>A shot without location? One tap on the map and it&#x27;s in place</li><li>Add, move or remove stops by hand</li><li>Trim long video clips and split them into parts</li><li>Projects saved automatically and kept in your Google backup</li></ul></div></div><div class="row"><div class="shot"><img src="/img/shots/en/03.webp" width="540" height="960" loading="lazy" alt="Choose how you travelled"></div><div><span class="kicker">3D cursors</span><h3>Choose how you travelled</h3><p>A 3D vehicle follows your route and changes at every leg: drive, fly, sail, ride or walk, just like you did.</p><ul><li>Cars, campervans, motorbikes, scooters, bikes, trains, buses, trams, planes, helicopters, ships, sailing boats, hot-air balloons and more</li><li>Hikers, a cat and a dog leave footprints along the way</li><li>Pick the colour of each vehicle</li><li>Travel as yourself: your photo in a frame, with a movement of your choice</li></ul></div></div><div class="row"><div class="shot"><img src="/img/shots/en/05.webp" width="540" height="960" loading="lazy" alt="A map for every mood"></div><div><span class="kicker">Map styles</span><h3>A map for every mood</h3><p>Choose the animated map that fits your story and add real 3D relief to watch the mountains rise as the cursor climbs.</p><ul><li>Satellite, 3D city buildings, outdoors and topographic with contour lines</li><li>Antique map, treasure map, blueprint, neon, light, dark and minimal</li><li>Route line in the colour and style you like</li><li>Highlight the countries or regions you crossed</li></ul></div></div><div class="row"><div class="shot"><img src="/img/shots/en/02.webp" width="540" height="960" loading="lazy" alt="It looks like a real travel film"></div><div><span class="kicker">Camera</span><h3>It looks like a real travel film</h3><p>The camera starts from the globe, swoops down into city streets, glides over the mountains and pulls back at the end to show the whole journey.</p><ul><li>Choose how close the camera follows and how much it tilts</li><li>Drone-style view over the landscape</li><li>Monuments and streets in 3D</li><li>Flag and name of each new country as you cross the border</li></ul></div></div><div class="row"><div class="shot"><img src="/img/shots/en/01.webp" width="540" height="960" loading="lazy" alt="Tell your trip your way"></div><div><span class="kicker">Story templates</span><h3>Tell your trip your way</h3><p>Your photos and videos are part of the story, not a slideshow at the end.</p><ul><li>Classic: the journey pauses at every stop to show what you saw there</li><li>On the road: the cursor never stops while your pictures roll across half the screen</li><li>Chapters: one day at a time, with a montage of each day&#x27;s memories</li><li>Album: photos land on the map, then end up in a diary</li><li>Photos full screen, large or above the cursor, with postcard, Ken Burns or circle effects</li></ul></div></div><div class="row"><div class="shot"><img src="/img/shots/en/07.webp" width="540" height="960" loading="lazy" alt="Titles, captions and numbers"></div><div><span class="kicker">Details</span><h3>Titles, captions and numbers</h3><p>Give your video the finishing touches that tell friends and family exactly where you were.</p><ul><li>Title with dates and a caption for every stop</li><li>Distance counter in several graphic styles</li><li>Recap at the end: distance, days, stops, countries, photos and videos</li><li>While the video exports, fun facts about the places you visited</li></ul></div></div><div class="row"><div class="shot"><img src="/img/shots/en/06.webp" width="540" height="960" loading="lazy" alt="Route animation for hikers, cyclists and road trippers"></div><div><span class="kicker">GPX, KML, KMZ</span><h3>Route animation for hikers, cyclists and road trippers</h3><p>Open a track recorded with your sports watch, bike computer or app: the hike or ride becomes a video along the real path.</p><ul><li>Real pace of the track, if you like</li><li>Live elevation profile</li><li>The app finds the photos and videos taken along the way</li><li>Footprints, bikes or any vehicle on the trail</li></ul></div></div><div class="row"><div class="shot"><img src="/img/shots/en/08.webp" width="540" height="960" loading="lazy" alt="A travel journal of every journey"></div><div><span class="kicker">My passport</span><h3>A travel journal of every journey</h3><p>My passport keeps count of all your trips, built from the photos of your exported videos.</p><ul><li>Map of the countries you visited, with a stamp for each one</li><li>Cities, continents and how much of the world you&#x27;ve seen</li><li>Kilometres on foot, by car, by train, by boat and by plane</li></ul></div></div>
+</div></section>
+
+<section class="dark center"><div class="wrap">
+<h2>Watch a trip come to life</h2>
+<p class="sub">A whole holiday, from the first stop to the last, made in a few minutes on a phone.</p>
+<a class="video" href="https://www.youtube.com/watch?v=Y6X791WDn6c" target="_blank" rel="noopener"><img src="/img/video-en.webp" width="1280" height="720" loading="lazy" alt="Animated travel map video made with TravelPicsLog"><span class="play"></span></a>
+<p class="video-note">Opens on YouTube.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2 class="center">Made for every kind of trip</h2>
+<div class="uses" style="margin-top:26px"><div class="use"><img src="/img/icons/car.webp" width="128" height="128" loading="lazy" alt=""><h3>Family holidays</h3><p>Relive the summer holiday with the children and send it to grandparents.</p></div><div class="use"><img src="/img/icons/campervan.webp" width="128" height="128" loading="lazy" alt=""><h3>Road trips and campervans</h3><p>Every stop of the road trip, kilometre after kilometre.</p></div><div class="use"><img src="/img/icons/hiker_female.webp" width="128" height="128" loading="lazy" alt=""><h3>Hiking and the Camino</h3><p>Your walk on the real trail, with the elevation profile.</p></div><div class="use"><img src="/img/icons/mountain_bike.webp" width="128" height="128" loading="lazy" alt=""><h3>Cycling and bikepacking</h3><p>From GPX to video, at the real pace of your ride.</p></div><div class="use"><img src="/img/icons/moto_tour.webp" width="128" height="128" loading="lazy" alt=""><h3>Motorbike tours</h3><p>Mountain passes and coast roads, bend after bend.</p></div><div class="use"><img src="/img/icons/cruise_ship.webp" width="128" height="128" loading="lazy" alt=""><h3>Cruises and sailing</h3><p>Port after port, across the sea.</p></div><div class="use"><img src="/img/icons/train.webp" width="128" height="128" loading="lazy" alt=""><h3>Interrail and city breaks</h3><p>Cities joined by train, all in one video.</p></div><div class="use"><img src="/img/icons/airliner.webp" width="128" height="128" loading="lazy" alt=""><h3>Big journeys and honeymoons</h3><p>From one continent to another, starting from the globe.</p></div></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap center">
+<h2>Free to try, one purchase for everything</h2>
+<p class="sub">Build your trip and watch the full preview with every option for free. Unlock the full version only if you love it.</p>
+<table class="cmp"><thead><tr><th></th><th>Free</th><th>Full version</th></tr></thead><tbody><tr><td>Create trips and full preview</td><td>✓</td><td>✓</td></tr><tr><td>All maps, cursors and story templates</td><td>✓</td><td>✓</td></tr><tr><td>Video exports</td><td>1</td><td>Unlimited</td></tr><tr><td>Watermark</td><td>Yes</td><td>No</td></tr><tr><td>Resolution</td><td>Up to Full HD</td><td>Up to 4K</td></tr><tr><td>Frames per second</td><td>Up to 30</td><td>Up to 60</td></tr><tr><td>Price</td><td>Free</td><td>One-time purchase</td></tr></tbody></table>
+<p class="cmp-note">No subscription, no charge per video and no ads.</p>
+<div class="private" style="text-align:left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><rect x="8.5" y="10.5" width="7" height="6" rx="1"/><path d="M10 10.5V9a2 2 0 0 1 4 0v1.5"/></svg><div><h3>Private by design</h3><p>Your photos and videos never leave your phone: the video is made right on your device and saved in your gallery.</p></div></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2 class="center">Frequently asked questions</h2>
+<div class="faq"><details class="q"><summary>Do I have to draw the route on the map?</summary><p>No. TravelPicsLog reads the place and time saved in your photos and videos by the camera and puts every stop on the map in the right order. You can still move, add or remove stops by hand.</p></details><details class="q"><summary>What if a photo has no location?</summary><p>One tap on the map and it&#x27;s in place. Photos with location are placed automatically.</p></details><details class="q"><summary>Can I make a video from a GPX track?</summary><p>Yes. Open a GPX, KML or KMZ file and the route is animated along the real path, at its real pace if you like, with the elevation profile and the photos you took along the way.</p></details><details class="q"><summary>Can I use photos from Google Drive?</summary><p>Yes. You can pick photos and videos from your gallery or from Google Drive.</p></details><details class="q"><summary>Which video formats can I export?</summary><p>Vertical 9:16 for reels, stories and shorts, square 1:1 and wide 16:9, up to 4K and up to 60 frames per second. The video is saved in your gallery as an MP4 file.</p></details><details class="q"><summary>Can I use my phone while the video is exporting?</summary><p>Yes. The export carries on even with the screen off or another app open.</p></details><details class="q"><summary>Is it free?</summary><p>The app is free to download and your first export is free, with a watermark and up to Full HD. A one-time purchase unlocks every video without the watermark, up to 4K. There is no subscription.</p></details><details class="q"><summary>Are my photos uploaded anywhere?</summary><p>No. The video is made on your phone and your photos and videos are never uploaded.</p></details><details class="q"><summary>Can I post the videos on social media?</summary><p>Yes, also on monetised channels, as long as the map credits in the video stay visible.</p></details><details class="q"><summary>Does it work on tablets?</summary><p>Yes, on Android phones and tablets, in light or dark style.</p></details><details class="q"><summary>Which languages does the app speak?</summary><p>English, Italian, Spanish, French, German, Portuguese, Japanese, Korean, Russian, Polish, Dutch, Turkish, Ukrainian, Swedish, Czech and Romanian.</p></details><details class="q"><summary>Is there an iPhone version?</summary><p>Today TravelPicsLog is available for Android on Google Play.</p></details></div>
+</div></section>
+
+<section class="final"><div class="wrap">
+<img class="wordmark" src="/img/wordmark.webp" width="900" height="228" loading="lazy" alt="">
+<h2>Watch your trip again</h2>
+<p>Your photos already know where you&#x27;ve been. Let them tell the story.</p>
+<div class="final-row">
+<a class="cta" href="https://play.google.com/store/apps/details?id=com.teo.travelpicslog&amp;hl=en_GB&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Den"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>Get it on Google Play</a>
+<div class="qr"><img src="/img/qr.png" width="136" height="136" loading="lazy" alt="QR code Google Play">Scan with your phone to open Google Play</div>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<span>© 2026 TravelPicsLog</span>
+<a href="/privacy-policy.html">Privacy policy</a>
+<a href="/terms-of-use.html">Terms of use</a>
+<a href="mailto:travelpicslog.app@gmail.com">Contact: travelpicslog.app@gmail.com</a>
+<span>Maps in screenshots and videos © Mapbox © OpenStreetMap</span>
+<span>Google Play is a trademark of Google LLC.</span>
+</div></footer>
+<script>
+/* Close the language menu when clicking elsewhere. */
+document.addEventListener("click", function (ev) {
+  var m = document.querySelector(".lang");
+  if (m.open && !m.contains(ev.target)) m.open = false;
+});
+</script>
+</body>
+</html>
